@@ -1,0 +1,23 @@
+Features of Library Book System API
+Add Book → Add new books to the library
+Return Book → Return a borrowed book
+Search Book → Search books by title
+Sort Books → Sort books by price
+Pagination → View books in pages
+
+Detailed API Functionalities
+1.Add Book
+Endpoint: /books (POST)
+Adds a new book to the system
+2.Borrow Book
+Endpoint: /borrow/{book_id} (POST)
+Marks book as unavailable
+3.Return Book
+Endpoint: /return/{book_id} (POST)
+Marks book as available
+4. Search
+Endpoint: /search?keyword=xyz
+Finds books by title
+5.Sorting
+Endpoint: /sort
+Sorts books by price
